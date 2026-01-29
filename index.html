@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Link Cleaner - SafeLinks</title>
+	<link rel="icon" type="image/svg+xml" href="favicon.svg">
+	<link rel="alternate icon" type="image/png" href="logo.png">
+	<link rel="stylesheet" href="styles.css">
+	<script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+	<div class="container">
+		<div class="glass-card">
+			<div class="header">
+				<div class="icon">🔗</div>
+				<h1>Link Cleaner</h1>
+			</div>
+
+			<div class="form-group">
+				<label for="safelink">SafeLink or Google Redirect URL</label>
+				<textarea id="safelink" placeholder="Paste your SafeLinks or Google redirect URL here..."
+					rows="4"></textarea>
+			</div>
+
+			<div class="form-group">
+				<label for="customDomain">Custom Domain (replaces the original)</label>
+				<div class="input-with-toggle">
+					<input type="text" id="customDomain" placeholder="localhost:3000" value="localhost:3000">
+					<button id="toggleDomain" class="toggle-btn active" title="Enable/Disable domain replacement">
+						<i data-lucide="check" class="toggle-icon"></i>
+					</button>
+				</div>
+				<small class="hint">Leave empty to use the original domain from the link</small>
+			</div>
+
+			<div class="actions">
+				<button id="cleanBtn" class="btn primary">
+					<i data-lucide="wand-2" class="btn-icon"></i>
+					Clean and View URL
+				</button>
+				<button id="redirectBtn" class="btn secondary">
+					<i data-lucide="rocket" class="btn-icon"></i>
+					Go to URL
+				</button>
+			</div>
+
+			<div id="result" class="result hidden">
+				<div class="result-header">
+					<span class="result-label">Cleaned URL:</span>
+					<button id="copyBtn" class="copy-btn" title="Copy to clipboard">
+						<i data-lucide="copy"></i>
+					</button>
+				</div>
+				<div id="cleanedUrl" class="cleaned-url"></div>
+			</div>
+
+			<div id="error" class="error hidden"></div>
+		</div>
+	</div>
+
+	<script src="script.js"></script>
+	<script>
+		// Initialize Lucide icons
+		lucide.createIcons();
+	</script>
+</body>
+
+</html>
