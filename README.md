@@ -27,9 +27,5 @@ A modern, sleek, and minimalist web tool to clean tracking and redirect paramete
 - **JavaScript (ES6)**: Real-time URL parsing and decoding.
 - **Lucide Icons**: Professional vector icons.
 
-## 📝 License
-
-This project is open-source and available under the [MIT License](LICENSE).
-
 ---
 Made with ✨ by Antigravity
