@@ -2,8 +2,6 @@
 
 A modern, sleek, and minimalist web tool to clean tracking and redirect parameters from URLs, specifically designed for **Microsoft SafeLinks** and **Google Redirects**.
 
-![Link Cleaner Logo](logo.png)
-
 ## 🚀 Features
 
 - **Clean Microsoft SafeLinks**: Automatically extracts the original destination from `safelinks.protection.outlook.com` URLs.
